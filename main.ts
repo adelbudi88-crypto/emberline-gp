@@ -1,3 +1,6 @@
+// Emberline GP — 3-sector figure-8 racer.
+// CITY ASPHALT (sunny) → LAVA FIELDS (rain) → ICE NIGHT (night), 5 named rivals (VEX-9, NOVA, KESTREL, ORCA, FERN), 3 laps, weather per lap.
+// Entry for best-racing-game-20261202-2000.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
